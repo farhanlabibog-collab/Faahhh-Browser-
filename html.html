@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Faahhh Browser</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Faahhh Browser 🚀</h1>
+
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search the web...">
+        <button onclick="search()">Search</button>
+    </div>
+
+    <script>
+        function search() {
+            var query = document.getElementById("searchInput").value.trim();
+            if(query !== ""){
+                window.location = "https://www.bing.com/search?q=" 
+                                  + encodeURIComponent(query);
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+/* ===== JavaFX Styling ===== */
+
+.root {
+    -fx-font-family: Arial;
+    -fx-background-color: #121212;
+}
+
+.button {
+    -fx-background-color: #333;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+}
+
+.button:hover {
+    -fx-background-color: #555;
+}
+
+.text-field {
+    -fx-pref-width: 600px;
+    -fx-font-size: 14px;
+}
+
+/* ===== HTML Home Page Styling ===== */
+
+body {
+    background-color: #121212;
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin-top: 100px;
+}
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.search-box input {
+    padding: 12px;
+    width: 300px;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 12px 20px;
+    font-size: 16px;
+    background-color: #1e90ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: #0077cc;
+}
